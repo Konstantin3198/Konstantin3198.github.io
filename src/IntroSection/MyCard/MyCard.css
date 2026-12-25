@@ -2,7 +2,7 @@
     --mainDistance:10px;
     --mainRadius:10px;
     --fontSize:16px;
-    --sectionHeight:330px;
+    --sectionHeight:400px;
 }
 
 #root{
@@ -10,8 +10,8 @@
 }
 
 #myCard{
-    width:800px;
-    height:480px;
+    width:950px;
+    height:550px;
     background-color: #ffffffe3;
     border-radius:var(--mainRadius);
     position:absolute;
